@@ -2,4 +2,3 @@
 source = "git"
 git = "https://github.com/KhronosGroup/SPIRV-Tools.git"
 prefix = "v"
-exclude_regex = ".*rc.*"
