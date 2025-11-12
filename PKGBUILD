@@ -25,7 +25,7 @@ makedepends=(
 )
 groups=(vulkan-devel)
 source=("git+https://github.com/KhronosGroup/SPIRV-Tools#tag=vulkan-sdk-$pkgver")
-b2sums=('af7a6cc07a03ef235977ffe42bb752ee44b81cc2229a3726ae10e9c86a3c5725d88240e3e3a3a40b26cfd96485eb44999642eccd1f4393bcc442779defa7666f')
+b2sums=('SKIP')
 
 build() {
   local cmake_options=(
